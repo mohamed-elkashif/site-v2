@@ -69,7 +69,7 @@ img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 button,input,textarea{font:inherit;color:inherit}
 button{cursor:pointer;background:none;border:none;padding:0}
-h1,h2,h3,h4{font-family:"Amiri",Georgia,serif;margin:0;line-height:1.32}
+h1,h2,h3,h4{font-family:"Amiri",Georgia,serif;margin:0;line-height:1.45}
 ::selection{background:rgba(216,181,108,.32);color:var(--text)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
 
@@ -179,7 +179,7 @@ html[data-theme="light"] .eyebrow{color:var(--gold-deep);background:rgba(166,124
   70%{box-shadow:0 0 0 10px rgba(20,160,136,0)}
   100%{box-shadow:0 0 0 0 rgba(20,160,136,0)}
 }
-.hero h1{font-size:clamp(2.7rem,6vw,5rem);font-weight:700;letter-spacing:-.01em;line-height:1.4;margin-bottom:24px}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4.6rem);font-weight:700;letter-spacing:-.01em;line-height:1.5;margin-bottom:24px}
 .shimmer-gold{
   display:inline-block;padding-bottom:.08em;line-height:inherit;vertical-align:baseline;
   background:linear-gradient(110deg,var(--gold) 0%,var(--gold-bright) 38%,#fff6df 50%,var(--gold) 68%,var(--gold-deep) 100%);
