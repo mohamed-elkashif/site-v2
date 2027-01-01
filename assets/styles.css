@@ -1,0 +1,176 @@
+/* ===== محمد الكاشف — نسخة جديدة (كريمي / أخضر / ذهبي) ===== */
+:root{
+  --cream:#F5EEE1;
+  --cream-2:#F2E9D8;
+  --cream-3:#EADFC9;
+  --green:#0D2B21;
+  --green-2:#12382B;
+  --gold:#C08A2D;
+  --gold-2:#E3B75C;
+  --gold-deep:#8F6519;
+  --ink:#1B2A22;
+  --ink-soft:#4C5C50;
+  --maxw:74rem;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:100%;-webkit-text-size-adjust:100%}
+html[data-fs="lg"]{font-size:130%}
+html,body{margin:0;padding:0}
+body{
+  background:var(--cream);color:var(--ink);
+  font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:1rem;line-height:1.9;
+  text-rendering:optimizeLegibility;
+}
+img{max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.display{font-family:"El Messiri","IBM Plex Sans Arabic",serif;font-weight:700;line-height:1.25;margin:0}
+
+/* ===== الهيدر ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:var(--green);
+  border-bottom:1px solid rgba(227,183,92,.55);
+  box-shadow:0 14px 34px -26px rgba(6,26,19,.95);
+}
+.site-header .bar{
+  max-width:var(--maxw);margin:0 auto;
+  padding:.6rem clamp(1rem,4vw,2.25rem);
+  display:flex;align-items:center;justify-content:space-between;
+  gap:.7rem clamp(1rem,3vw,2.5rem);flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;min-width:0}
+.brand img{width:2.1rem;height:2.1rem;border-radius:.6rem;flex:0 0 auto;
+  box-shadow:0 0 0 1px rgba(227,183,92,.7),0 8px 18px -10px #000}
+.brand .txt{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.brand .name{font-family:"El Messiri",serif;font-weight:700;font-size:1.2rem;color:var(--gold-2);white-space:nowrap}
+.brand .role{font-size:.68rem;color:rgba(245,238,225,.62);white-space:nowrap}
+nav.main{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
+  gap:.08rem .16rem;min-width:0;max-width:100%}
+nav.main a{
+  display:inline-block;white-space:nowrap;text-decoration:none;
+  color:rgba(245,238,225,.9);font-size:.95rem;font-weight:500;
+  padding:.32rem .56rem;border-radius:.5rem;line-height:1.7;
+}
+nav.main a:hover,nav.main a:focus-visible{color:var(--gold-2);background:rgba(227,183,92,.12)}
+nav.main a[aria-current="page"]{color:var(--gold-2);box-shadow:inset 0 -2px 0 var(--gold)}
+
+@media (max-width:780px){
+  .site-header .bar{padding:.45rem .8rem .3rem;justify-content:center;row-gap:.1rem}
+  .brand{width:100%;justify-content:center}
+  .brand img{width:1.85rem;height:1.85rem}
+  .brand .role{display:none}
+  nav.main{width:100%;justify-content:center;gap:.02rem .06rem}
+  nav.main a{font-size:.95rem;padding:.26rem .4rem}
+}
+
+/* ===== الهيرو ===== */
+.hero{
+  position:relative;isolation:isolate;overflow:hidden;
+  background:
+    radial-gradient(115% 85% at 88% 2%, rgba(227,183,92,.24), transparent 58%),
+    radial-gradient(85% 75% at 4% 104%, rgba(13,43,33,.12), transparent 62%),
+    linear-gradient(178deg,#F8F2E7 0%,#F3EADA 58%,#EDE1CB 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-image:
+    repeating-linear-gradient(0deg,rgba(192,138,45,.16) 0 1px,transparent 1px 46px),
+    repeating-linear-gradient(90deg,rgba(192,138,45,.16) 0 1px,transparent 1px 46px);
+  opacity:.4;
+  -webkit-mask-image:radial-gradient(120% 100% at 50% 0%,#000 30%,transparent 78%);
+          mask-image:radial-gradient(120% 100% at 50% 0%,#000 30%,transparent 78%);
+}
+.hero .wrap{
+  position:relative;max-width:var(--maxw);margin:0 auto;
+  padding:clamp(1.5rem,4.5vw,3.8rem) clamp(1rem,4vw,2.25rem) clamp(1.6rem,4vw,3.2rem);
+  display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);
+  align-items:center;gap:clamp(1.5rem,4vw,3.6rem);
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:.6rem;margin:0;
+  color:var(--gold);font-weight:600;font-size:.92rem;letter-spacing:.05em;
+}
+.kicker::before{content:"";width:2.4rem;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+h1.title{
+  margin:.4rem 0 0;color:var(--green);word-spacing:.1em;
+  font-size:clamp(2.3rem,7vw,4.5rem);line-height:1.16;
+}
+h1.title .gold{color:var(--gold)}
+.rule{display:flex;align-items:center;gap:.55rem;margin:.9rem 0 .95rem;max-width:26rem}
+.rule::before,.rule::after{content:"";height:1px;flex:1}
+.rule::before{background:linear-gradient(90deg,rgba(192,138,45,0),var(--gold))}
+.rule::after{background:linear-gradient(90deg,var(--gold),rgba(192,138,45,0))}
+.rule i{width:.46rem;height:.46rem;background:var(--gold);transform:rotate(45deg);flex:0 0 auto}
+.tagline{margin:0;max-width:33ch;color:var(--ink-soft);font-size:clamp(1rem,2.3vw,1.1rem);line-height:1.95}
+.cta{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.7rem 1.2rem;border-radius:.7rem;text-decoration:none;
+  font-weight:600;font-size:.97rem;line-height:1.6;border:1px solid transparent;
+  transition:transform .15s ease,background .15s ease,color .15s ease;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--green);color:var(--cream);box-shadow:0 14px 26px -16px rgba(13,43,33,.9)}
+.btn-primary:hover{background:var(--green-2)}
+.btn-ghost{border-color:rgba(192,138,45,.8);color:var(--gold-deep);background:rgba(227,183,92,.1)}
+.btn-ghost:hover{background:rgba(227,183,92,.22)}
+.social-line{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .5rem;margin:1.2rem 0 0;
+  font-size:.85rem;color:var(--ink-soft)}
+.social-line a{color:var(--gold-deep);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px}
+.social-line a:hover{border-bottom-color:var(--gold)}
+.social-line .dot{color:rgba(192,138,45,.6)}
+
+/* الصورة */
+.portrait{position:relative;margin:0;justify-self:center;width:min(100%,21.5rem)}
+.portrait .frame{
+  display:block;position:relative;padding:.42rem;
+  border-radius:12rem 12rem 1rem 1rem;
+  background:linear-gradient(160deg,var(--gold-2),var(--gold) 48%,#8B5F1C);
+  box-shadow:0 34px 60px -34px rgba(13,43,33,.85);
+}
+.portrait .frame img{
+  display:block;width:100%;height:auto;
+  border-radius:11.6rem 11.6rem .62rem .62rem;
+  background:var(--green);
+}
+.portrait .halo{
+  position:absolute;bottom:-1.2rem;left:-1.2rem;width:6rem;height:6rem;
+  border-radius:50%;border:1px solid rgba(192,138,45,.5);z-index:-1;
+}
+.portrait .halo2{
+  position:absolute;top:-1rem;right:-1rem;width:4rem;height:4rem;border-radius:50%;
+  background:radial-gradient(circle at 40% 35%,rgba(227,183,92,.5),rgba(227,183,92,0) 70%);
+  z-index:-1;
+}
+
+/* الموبايل: بانوراما الصورة بعرض الشاشة */
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:1.15rem;padding:0 clamp(.9rem,4vw,1.4rem) 1.6rem}
+  .portrait{order:1;width:100%;max-width:none;justify-self:stretch;margin:0}
+  .portrait .frame{padding:.3rem;border-radius:1.3rem 1.3rem .5rem .5rem}
+  .portrait .frame img{
+    border-radius:1.05rem 1.05rem .25rem .25rem;
+    aspect-ratio:4/5;max-height:37vh;object-fit:cover;object-position:center 18%;
+  }
+  .portrait .halo,.portrait .halo2{display:none}
+  .hero-text{order:2}
+  .kicker{font-size:.88rem}
+  h1.title{font-size:clamp(2rem,10.5vw,2.75rem)}
+  .tagline{max-width:none}
+  .cta{gap:.55rem}
+  .btn{flex:1 1 12rem}
+}
+
+/* ===== الفوتر ===== */
+.site-footer{
+  background:var(--green);color:rgba(245,238,225,.8);
+  border-top:1px solid rgba(227,183,92,.5);
+  padding:1.3rem clamp(1rem,4vw,2.25rem) 1.1rem;
+}
+.site-footer .in{max-width:var(--maxw);margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:.55rem;text-align:center}
+.site-footer .powered{height:3.9rem;width:auto;display:block;opacity:.96}
+.site-footer .copy{margin:0;font-size:.78rem;color:rgba(245,238,225,.62);max-width:46ch}
+.site-footer .links{display:flex;flex-wrap:wrap;justify-content:center;gap:.25rem .7rem;font-size:.8rem}
+.site-footer .links a{color:rgba(245,238,225,.82);text-decoration:none}
+.site-footer .links a:hover{color:var(--gold-2)}
